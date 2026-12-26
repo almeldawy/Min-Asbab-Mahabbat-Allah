@@ -1,0 +1,44 @@
+{
+ "id": "./",
+ "name": "Parmi les causes de l’amour d’Allah pour le serviteur",
+ "short_name": "L’amour d’Allah",
+ "description": "Traduction française d'une conférence du Cheikh ʿUbayd al-Jâbirî, lisible hors connexion.",
+ "lang": "fr",
+ "dir": "ltr",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#f4eaf1",
+ "theme_color": "#4a2140",
+ "categories": [
+  "books",
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
